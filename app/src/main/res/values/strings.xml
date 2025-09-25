@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Custom Printing App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="at_custom_printease_we_believe_every_product_tells_a_story_whether_it_s_a_personalized_t_shirt_a_mug_with_your_favorite_memory_or_a_business_card_that_makes_a_lasting_impression_our_goal_is_to_bring_your_ideas_to_life_through_high_quality_custom_printing_with_a_wide_range_of_products_easy_to_use_design_tools_and_reliable_service_we_make_printing_simple_creative_and_affordable_from_individuals_to_businesses_we_help_our_customers_turn_everyday_items_into_unique_meaningful_creations_our_mission_is_to_deliver_creativity_quality_and_satisfaction_with_every_order">At Custom PrintEase, we believe every product tells a story. Whether it’s a personalized T-shirt, a mug with your favorite memory, or a business card that makes a lasting impression, our goal is to bring your ideas to life through high-quality custom printing. With a wide range of products, easy-to-use design tools, and reliable service, we make printing simple, creative, and affordable. From individuals to businesses, we help our customers turn everyday items into unique, meaningful creations. Our mission is to deliver creativity, quality, and satisfaction with every order.</string>
+
+</resources>
